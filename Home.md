@@ -6,5 +6,6 @@ Welcome to the Wiki!
   * [Paradigmas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Paradigmas)
   * [Herramientas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Herramientas)
 * [Base de Datos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Base-de-Datos)
-
+  * [SQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/SQL)
+  * [NOSQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/NOSQL)
 
