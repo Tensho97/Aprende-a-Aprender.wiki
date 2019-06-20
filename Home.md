@@ -5,5 +5,6 @@ Welcome to the Wiki!
   * [Conceptos Generales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Conceptos-Generales)
   * [Paradigmas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Paradigmas)
   * [Herramientas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Herramientas)
+* [Base de Datos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Base-de-Datos)
 
 
