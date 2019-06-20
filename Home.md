@@ -3,7 +3,7 @@ Welcome to the Wiki!
   * [Lenguajes](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Lenguajes)
   * [Patrones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Patrones)
   * [Conceptos Generales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Conceptos-Generales)
-  * [Patrones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Patrones)
-  * [Patrones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Patrones)
+  * [Paradigmas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Paradigmas)
+  * [Herramientas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Herramientas)
 
 
