@@ -1,4 +1,4 @@
 Welcome to the Wiki!
 * [Programación](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Programacion)
-* * [Lenguajes](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Lenguajes)
+ * [Lenguajes](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Lenguajes)
 
