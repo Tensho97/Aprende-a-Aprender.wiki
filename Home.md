@@ -1,6 +1,7 @@
 Welcome to the Wiki!
 * [Programación](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Programacion)
   * [Lenguajes](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Lenguajes)
+    * [Java](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Java)
   * [Patrones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Patrones)
   * [Conceptos Generales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Conceptos-Generales)
   * [Paradigmas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Paradigmas)
