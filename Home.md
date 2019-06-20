@@ -9,4 +9,5 @@ Welcome to the Wiki!
   * [SQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/SQL)
   * [NOSQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/NOSQL)
 * [Cultura General](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Cultura-General)
+  * [Historietas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Historietas)
 
