@@ -5,6 +5,7 @@ Welcome to the Wiki!
       * [FrameWorks](https://github.com/Tensho97/Aprende-a-Aprender/wiki/FrameWorks)
   * [Patrones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Patrones)
     * [Patrones de Comportamiento](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PatronesDeComportamiento)
+      1. Iterator
     * [Patrones de Creación](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PatronesDeCreacion)
     * [Patrones Estructurales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PatronesEstructurales)
     * [Patrones  Fundamentales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PatronesFundamentales)
