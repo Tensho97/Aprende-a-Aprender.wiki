@@ -8,4 +8,5 @@ Welcome to the Wiki!
 * [Base de Datos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Base-de-Datos)
   * [SQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/SQL)
   * [NOSQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/NOSQL)
+* [Cultura General](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Cultura-General)
 
