@@ -19,6 +19,3 @@ Welcome to the Wiki!
 * [Protocolos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Protocolos)
 
 
-Hola esto es una modificacion
-
-cambio 
