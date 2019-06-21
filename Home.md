@@ -4,6 +4,7 @@ Welcome to the Wiki!
   1. [Boxing y Unboxing](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Boxing-y-Unboxing)
   * [Lenguajes](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Lenguajes)
     * [Java](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Java)
+      * [Excepciones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/ExcepcionesJava)
       * [FrameWorks](https://github.com/Tensho97/Aprende-a-Aprender/wiki/FrameWorks)
   * [Patrones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Patrones)
     * [Patrones de Comportamiento](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PatronesDeComportamiento)
