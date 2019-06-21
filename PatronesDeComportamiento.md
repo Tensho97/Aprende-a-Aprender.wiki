@@ -1,0 +1,1 @@
+Los **patrones de comportamiento** caracterizan las formas en las que interactúan y reparten las responsabilidades las distintas clases u objetos.
