@@ -38,6 +38,7 @@ Welcome to the Wiki!
     1. [Operador Elvis](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Operador-Elvis)
     1. [Polimorfismo y sus tipos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Polimorfismo-y-sus-tipos)
     1. [Programación Funcional](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Programaci%C3%B3n-Funcional)
+    1. [Scope](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Scope)
   * [Paradigmas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Paradigmas)
   * [Herramientas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Herramientas)
 * [Base de Datos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Base-de-Datos)
