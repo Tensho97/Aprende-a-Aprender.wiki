@@ -19,15 +19,21 @@ Todos los valores pasados al objeto estarán en el heap, y el valor como tal ser
 
 Creamos una variable entera (int):
 
-`int i = 123;`
+```java 
+int i = 123; 
+```
 
 Luego copiamos el valor de esa variable en un objeto tipo object:
 
-`object o = i;           // boxing implicito`
+```java 
+object o = i;           // boxing implicito
+```
 
 O también esta versión:
 
-` object o = (object)i;   // se usa un casting para ejecutar boxing explicito`
+```java 
+object o = (object)i;   // se usa un casting para ejecutar boxing explicito 
+```
 
 Aquí se crea una referencia (`o`), que estará en el _stack_ o pila. Esta referencia apuntará al valor de tipo entero, que estará en el_ heap_.
 
@@ -35,11 +41,13 @@ Aquí se crea una referencia (`o`), que estará en el _stack_ o pila. Esta refer
 
 * **Unboxing:** convertir un objeto en un tipo por valor. 
 
-`int i = 123;`
+```java
+int i = 123;
 
-`object o = i;           // boxing implícito`
+object o = i;           // boxing implícito
 
-`int j = (int)o;         // unboxing`
+int j = (int)o;         // unboxing
+```
 
 ![](http://2.bp.blogspot.com/-BTADKw-0xXA/UxJrxUgKxkI/AAAAAAAAHD8/c2QL3-2P_20/s1600/Art%C3%ADculo+-+20140301+-+Boxing+y+Unboxing+en+C%23+-+Unboxing+process.gif)
 
