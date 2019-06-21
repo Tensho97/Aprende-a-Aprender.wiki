@@ -51,7 +51,6 @@ Welcome to the Wiki!
   * [NOSQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/NOSQL)
 * [Cultura General](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Cultura-General)
   * [Historietas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Historietas)
-* [Cultura General](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Cultura-General)
 * [Entornos de Desarrollo](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Entornos-de-Desarrollo)
 * [Servidores](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servidores)
   * [Servidores Web](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servidores-Web)
