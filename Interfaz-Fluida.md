@@ -1,5 +1,6 @@
 # ¿Qué es?
-Son interfaces o clases que cuando invocamos a un método concreto nos devuelve el mismo objeto modificado . De tal forma que podemos volver a solicitar otro método del mismo objeto y encadenar más operaciones.
+Son interfaces o clases que cuando invocamos a un método concreto nos devuelve el mismo objeto modificado.
+De tal forma que podemos volver a solicitar otro método del mismo objeto y encadenar más operaciones.
 
 <p align="center">
   <img src="https://www.arquitecturajava.com/wp-content/uploads/00132.gif">
