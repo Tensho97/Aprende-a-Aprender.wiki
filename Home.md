@@ -8,6 +8,7 @@ Welcome to the Wiki!
     * [Java](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Java)
       * [Excepciones Java](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Excepciones-Java)
         1. [Jerarquía de Excepciones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Jerarquía-Excepciones)
+      * [Genéricos Java](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Genéricos-Java)
       * [FrameWorks](https://github.com/Tensho97/Aprende-a-Aprender/wiki/FrameWorks)
   * [Patrones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Patrones)
     * [Patrones de Comportamiento](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PatronesDeComportamiento)
