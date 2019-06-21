@@ -88,3 +88,6 @@ public class Comparador {
 <p align="center">
 <img src="https://www.arquitecturajava.com/wp-content/uploads/JavaScript_Closure_Intro-1.png">
 </p>
+
+***
+Autora: Vanesa
