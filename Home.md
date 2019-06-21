@@ -2,6 +2,7 @@ Welcome to the Wiki!
 * [Programación](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Programacion)
   * [Lenguajes](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Lenguajes)
     * [Java](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Java)
+      * [Class Loader](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Class-Loader)
       * [Excepciones Java](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Excepciones-Java)
         1. [Jerarquía de Excepciones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Jerarquía-Excepciones)
       * [Genéricos Java](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Genéricos-Java)
