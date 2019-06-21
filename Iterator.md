@@ -27,7 +27,7 @@ La clase que accede a la colección solamente a través de dicho interfaz perman
 
 Main.java
 
-```
+```java
 package Iterator;
 
 public class Main
@@ -71,7 +71,7 @@ public class Main
 
 Agregado.java
 
-```
+```java
 package Iterator;
 
 public interface Agregado
@@ -82,7 +82,7 @@ public interface Agregado
 
 AgregadoConcreto.java
 
-```
+```java
 package Iterator;
 
 import java.util.Vector;
@@ -120,7 +120,7 @@ public class AgregadoConcreto implements Agregado
 Iterador.java
 
 
-```
+```java
 package Iterator;
 
 public interface Iterador
@@ -134,7 +134,7 @@ public interface Iterador
 
 IteradorConcreto.java
 
-```
+```java
 package Iterator;
 
 public class IteradorConcreto implements Iterador
