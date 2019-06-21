@@ -1,6 +1,6 @@
 Welcome to the Wiki!
 * [Programación](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Programacion)
- 1. [.NET](https://github.com/Tensho97/Aprende-a-Aprender/wiki/.NET)
+  1. [.NET](https://github.com/Tensho97/Aprende-a-Aprender/wiki/.NET)
   * [Lenguajes](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Lenguajes)
     * [Java](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Java)
       * [FrameWorks](https://github.com/Tensho97/Aprende-a-Aprender/wiki/FrameWorks)
