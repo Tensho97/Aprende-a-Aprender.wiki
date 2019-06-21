@@ -36,6 +36,7 @@ Welcome to the Wiki!
     1. [Ley de Démeter](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Ley-de-D%C3%A9meter)
     1. [Objeto Null](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Objeto-Null)
     1. [Operador Elvis](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Operador-Elvis)
+    1. [Polimorfismo y sus tipos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Polimorfismo-y-sus-tipos)
   * [Paradigmas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Paradigmas)
   * [Herramientas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Herramientas)
 * [Base de Datos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Base-de-Datos)
