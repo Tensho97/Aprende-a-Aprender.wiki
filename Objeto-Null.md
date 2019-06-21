@@ -3,5 +3,5 @@ La palabra reservada “null” indica que una variable que referencia a un obje
 Es decir, no nos basta con declarar la variable, tenemos que inicializarla o modificarle el valor para no operar con el valor "null", que es el valor que tendrá por defecto.
 
 ***
-
+***
 Autora: Vanesa
