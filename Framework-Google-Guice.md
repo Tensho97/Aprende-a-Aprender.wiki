@@ -26,5 +26,7 @@ Guide fue creado a partir de Java 5, con lo cual ya tenía esas herramientas y s
 <p align="center">
 <img src="http://syscolabs.lk/wp-content/uploads/2015/12/Dependency-Injection-with-Google-Guice.jpg">
 </p>
+
 ***
+
 Autora: Vanesa
