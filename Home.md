@@ -6,6 +6,7 @@ Welcome to the Wiki!
   1. [Covarianza, Contravarianza e Invarianza](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Covarianza,-Contravarianza-e-Invarianza)
   1. [Expresiones y Sentencias](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Expresiones-y-Sentencias)
   1. [Ley de Démeter](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Ley-de-D%C3%A9meter)
+  1. [Objeto Null](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Objeto-Null)
   * [Lenguajes](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Lenguajes)
     * [Java](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Java)
       * [Excepciones Java](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Excepciones-Java)
