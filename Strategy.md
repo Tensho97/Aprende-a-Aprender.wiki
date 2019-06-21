@@ -20,7 +20,7 @@
 
 ConcreteStrategyA y ConcreteStrategyB, en el ejemplo, hacen lo mismo, pero emplean distinta metodología para llegar al resultado.
 
-### Llevado a codigo
+### Llevado a código
 
 ```java
 class Cliente {
