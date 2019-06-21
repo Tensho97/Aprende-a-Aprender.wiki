@@ -7,8 +7,7 @@ Cuando se produce una excepción dentor del un programa Java, se crea un objeto 
 La superclase de todas las clases de excepción es Throwable, de la cual derivan a su vez dos clases:
 
 *  Error: representan errores de la máquina virtual java, como por ejemplo un fallo en uno de los módulos nativos, una falta de memoria por parte del sistema, etc., por lo que este tipo de excepción no debe ser capturada por el código de la aplicación
-
-*Exception: Representa los fallos del programa producidos por algún error en el código. por ejemplo el uso incorrecto de un método
+* Exception: Representa los fallos del programa producidos por algún error en el código. por ejemplo el uso incorrecto de un método
 
 ![](http://dis.um.es/~lopezquesada/documentos/IES_1213/IAW/curso/UT3/ActividadesAlumnos/2/images/clase1.jpg)
 
