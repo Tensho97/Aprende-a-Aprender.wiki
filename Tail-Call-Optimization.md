@@ -26,3 +26,9 @@ Para ello, **es necesario que la llamada a un función sea lo último que hagamo
 El uso más común del Tail Call Optimization se conoce como **Tail Recursion**.
 
 El Tail Recursion es la técnica mediante la cual **una función recursiva escrita de forma apropiada, se aprovecha de las ventajas de TCO** y mantiene un consumo de pila constante. 
+
+***
+
+***
+
+Autor: Richard 
