@@ -9,6 +9,8 @@ Welcome to the Wiki!
       * [FrameWorks](https://github.com/Tensho97/Aprende-a-Aprender/wiki/FrameWorks)
         1. [Framework Google Guice](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Framework-Google-Guice)
       * [Google Guava](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Google-Guava)
+      * [Inner Class](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Inner-Class)
+        1. [Clases Anónimas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Clases-Anónimas)
   * [Patrones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Patrones)
     * [Patrones de Comportamiento](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PatronesDeComportamiento)
       1. [Iterator](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Iterator)
