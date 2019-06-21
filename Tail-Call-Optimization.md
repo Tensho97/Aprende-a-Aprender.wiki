@@ -4,9 +4,9 @@ Al aplicar **recursividad**, una función requiere invocarse a si misma con otro
 Pensemos en el siguiente ejemplo:
 
 ```java
-System.out.print (obtenerAreaDeUnCirculo(3))
+System.out.print(obtenerAreaDeUnCirculo(3))
 
-	public int calcularFactorial(int numero){
+	public int calcularFactorial(int numero) {
 
 	if (numero == 1)
 		return 1;
