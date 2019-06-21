@@ -16,9 +16,9 @@ Ambos usan el método de la clase padre, pero según sea un Triángulo o un Cír
 **Hay varios tipos de polimorfismo:**
 
 * **El polimorfismo paramétrico:** es la capacidad para definir varias funciones utilizando el mismo nombre, pero usando parámetros diferentes (nombre y/o tipo). El polimorfismo paramétrico selecciona automáticamente el método correcto a aplicar en función del tipo de datos pasados en el parámetro. Por lo tanto, podemos por ejemplo, definir varios métodos de addition(), efectuando una suma de valores.
-  * El método int addition (int,int) devolvería la suma de dos números enteros.
-  * El método float addition (float, float) devolvería la suma de dos flotantes.
-  * El método char addition (char, char) daría por resultado la suma de dos caracteres definidos por el autor.
+  * El método `int addition (int, int)` devolvería la suma de dos números enteros.
+  * El método `float addition (float, float)` devolvería la suma de dos flotantes.
+  * El método `char addition (char, char)` daría por resultado la suma de dos caracteres definidos por el autor.
 
 Según los parámetros que le pasemos, se determinará a qué método llamar.
 
