@@ -1,4 +1,4 @@
-En ciertos lenguajes de programación, el operador Elvis, a menudo escrito` ?:`, ` or` o `||`, es un operador binario que devuelve su primer operando si ese operando se evalúa a un valor verdadero, y si la respuesta es un valor falso (false) devuelve su segundo operando. 
+En ciertos lenguajes de programación, el **operador Elvis**, a menudo escrito` ?:`, ` or` o `||`, es un operador binario que devuelve su primer operando si ese operando se evalúa a un valor verdadero, y si la respuesta es un valor falso (false) devuelve su segundo operando. 
 
 El operador Elvis es una variante del operador condicional, ? : en el sentido de que la expresión con el operador Elvis ```A ?: B``` es aproximadamente equivalente a la expresión `A ? A : B`.
 
