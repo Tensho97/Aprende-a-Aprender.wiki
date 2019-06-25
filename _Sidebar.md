@@ -2,7 +2,6 @@ Welcome to the Wiki!
 
 ## [**Programación**](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Programacion)
 ---
----
 
 #### [Lenguajes](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Lenguajes)
 ---
@@ -60,7 +59,6 @@ Welcome to the Wiki!
 
 ## [**Base de Datos**](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Base-de-Datos)
 ---
----
 
 * [Conceptos generales de Bases de datos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Conceptos-generales-BBDD)
   1. [Clave de negocio vs Clave Subrogada](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Clave-negocio-clave-subrogada)
@@ -73,7 +71,6 @@ Welcome to the Wiki!
 * [NOSQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/NOSQL)
 
 ## [Cultura General](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Cultura-General)
----
 ---
 
 * [Historietas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Historietas)
@@ -92,18 +89,15 @@ Welcome to the Wiki!
 
 ## [Entornos de Desarrollo](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Entornos-de-Desarrollo)
 ---
----
 
 ## [Servidores](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servidores)
----
 ---
 
 * [Servidores Web](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servidores-Web)
 * [Servidores Aplicaciones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servidores-Aplicaciones)
+
 ## [Web Services](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Web-Services)
----
 ---
 
 ## [Protocolos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Protocolos)
----
 ---
