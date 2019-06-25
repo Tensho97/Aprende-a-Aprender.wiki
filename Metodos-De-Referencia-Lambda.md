@@ -74,3 +74,32 @@ List  lista = listSupplier.get();
 ```
 
 Y ahora usando **métodos de referencia**:
+
+```java
+Supplier<List> listSupplier = ArrayList::new;
+List lista = listSupplier.get();
+```
+Nótese el **uso de la interface funcional java.util.function.Supplier** y la invocación de su método +get():T el cual retorna la lista como tal.
+
+**Si el constructor recibe parámetros**, tenemos que usar una interface funcional que defina un método que reciba los parámetros. En el siguiente ejemplo, vamos a crear nuevamente una lista, pero esta vez queremos que se invoque el constructor que recibe la capacidad inicial de la lista.
+
+Primero veamos cómo se escribiría usando una **expresión lambda**:
+
+```java
+Function<Integer,  List> listSupplier = (num) ­> new  ArrayList(num);
+List lista = listSupplier.apply(5); 
+```
+
+Y ahora **usando métodos de referencia**:
+
+```java
+Function<Integer, List> listSupplier = ArrayList::new; 
+List  lista = listSupplier.apply(5);
+```
+
+Nótese el **uso de la interface funcional java.util.function.Function** y la invocación de su método _+apply(T):R_ el cual recibe el parámetro que luego será pasado al constructor. Si el constructor recibe dos parámetros, se podría usar la interface funcional **java.util.function.BiFunction<T,U,R>** la cual define el método _+apply(T,U):R_ que recibe dos parametros.
+
+***
+***
+
+Autor: Richard
