@@ -37,3 +37,14 @@ class Test {
 }
 
 ```
+Salida: Nuevo hilo creado 
+
+***
+El código queda más limpio, directo e intuitivo que en el anterior caso.
+
+
+***
+
+
+***
+Autora : Andrea
