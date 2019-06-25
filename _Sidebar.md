@@ -2,38 +2,42 @@ Welcome to the Wiki!
 
 ### [**Programación**](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Programacion)
 ---
-* [Lenguajes](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Lenguajes)
-  * [Java](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Java)
-    1. [Class Loader](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Class-Loader)
-    1. [Google Guava](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Google-Guava)
-    * [Excepciones Java](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Excepciones-Java)
-      1. [Jerarquía de Excepciones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Jerarquía-Excepciones)
-    * [Genéricos Java](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Genéricos-Java)
-      1. [Super y Extends en Genéricos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Super-Extends-Genéricos)
-    * [FrameWorks](https://github.com/Tensho97/Aprende-a-Aprender/wiki/FrameWorks)
-      1. [Framework Google Guice](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Framework-Google-Guice)
-    * [Inner Class](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Inner-Class)
-      1. [Clases Anónimas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Clases-Anónimas)
+---
 
-* [Patrones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Patrones)
-  * [Patrones de Comportamiento](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PatronesDeComportamiento)
-    1. [Iterator](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Iterator)
-    1. [Null Pattern](https://github.com/Tensho97/Aprende-a-Aprender/wiki/NullPattern)
-    1. [Observer](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Observer)
-    1. [Strategy](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Strategy)
-  * [Patrones de Creación](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PatronesDeCreacion)
-    1. [Builder](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Builder)
-    1. [Factory Method](https://github.com/Tensho97/Aprende-a-Aprender/wiki/FactoryMethod)
-    1. [Singleton](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Singleton)
-  * [Patrones Estructurales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PatronesEstructurales)
-    1. [Facade](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Facade)
-    1. [Adapter](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Adapter)
-    1. [Composite](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Composite)
-  * [Patrones  Fundamentales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PatronesFundamentales)
-    1. [Marker Interface](https://github.com/Tensho97/Aprende-a-Aprender/wiki/MarkerInterface)
-    1. [Delegation](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Delegation)
-    1. [Interface](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Interface)
+#### [Lenguajes](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Lenguajes)
+---
+* [Java](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Java)
+  1. [Class Loader](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Class-Loader)
+  1. [Google Guava](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Google-Guava)
+  * [Excepciones Java](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Excepciones-Java)
+    1. [Jerarquía de Excepciones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Jerarquía-Excepciones)
+  * [Genéricos Java](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Genéricos-Java)
+    1. [Super y Extends en Genéricos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Super-Extends-Genéricos)
+  * [FrameWorks](https://github.com/Tensho97/Aprende-a-Aprender/wiki/FrameWorks)
+    1. [Framework Google Guice](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Framework-Google-Guice)
+  * [Inner Class](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Inner-Class)
+    1. [Clases Anónimas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Clases-Anónimas)
 
+#### [Patrones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Patrones)
+---
+
+* [Patrones de Comportamiento](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PatronesDeComportamiento)
+  1. [Iterator](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Iterator)
+  1. [Null Pattern](https://github.com/Tensho97/Aprende-a-Aprender/wiki/NullPattern)
+  1. [Observer](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Observer)
+  1. [Strategy](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Strategy)
+* [Patrones de Creación](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PatronesDeCreacion)
+  1. [Builder](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Builder)
+  1. [Factory Method](https://github.com/Tensho97/Aprende-a-Aprender/wiki/FactoryMethod)
+  1. [Singleton](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Singleton)
+* [Patrones Estructurales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PatronesEstructurales)
+  1. [Facade](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Facade)
+  1. [Adapter](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Adapter)
+  1. [Composite](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Composite)
+* [Patrones  Fundamentales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PatronesFundamentales)
+  1. [Marker Interface](https://github.com/Tensho97/Aprende-a-Aprender/wiki/MarkerInterface)
+  1. [Delegation](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Delegation)
+  1. [Interface](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Interface)
 * [Conceptos Generales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Conceptos-Generales)
   1. [.NET](https://github.com/Tensho97/Aprende-a-Aprender/wiki/.NET)
   1. [Boxing y Unboxing](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Boxing-y-Unboxing)
@@ -56,6 +60,7 @@ Welcome to the Wiki!
 
 ### [**Base de Datos**](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Base-de-Datos)
 ---
+---
 
 * [Conceptos generales de Bases de datos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Conceptos-generales-BBDD)
   1. [Clave de negocio vs Clave Subrogada](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Clave-negocio-clave-subrogada)
@@ -68,6 +73,7 @@ Welcome to the Wiki!
 * [NOSQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/NOSQL)
 
 ### [Cultura General](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Cultura-General)
+---
 ---
 
 * [Historietas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Historietas)
@@ -86,14 +92,18 @@ Welcome to the Wiki!
 
 ### [Entornos de Desarrollo](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Entornos-de-Desarrollo)
 ---
+---
 
 ### [Servidores](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servidores)
+---
 ---
 
 * [Servidores Web](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servidores-Web)
 * [Servidores Aplicaciones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servidores-Aplicaciones)
 ### [Web Services](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Web-Services)
 ---
+---
 
 ### [Protocolos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Protocolos)
+---
 ---
