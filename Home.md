@@ -48,6 +48,7 @@ Welcome to the Wiki!
     * [Programación Funcional](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Programaci%C3%B3n-Funcional)
   * [Herramientas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Herramientas)
 * [Base de Datos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Base-de-Datos)
+  * [Conceptos generales de Bases de datos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Conceptos-generales-BBDD)
   * [SQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/SQL)
     1. [PostgreSQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PostgreSQL)
   * [NOSQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/NOSQL)
