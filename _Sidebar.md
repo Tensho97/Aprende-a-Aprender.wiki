@@ -2,10 +2,10 @@
 # INDICE
 
 ## [**Programación**](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Programacion)
----
 
-#### [Lenguajes](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Lenguajes)
----
+
+### [Lenguajes](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Lenguajes)
+
 * [Java](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Java)
   1. [Class Loader](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Class-Loader)
   1. [Google Guava](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Google-Guava)
@@ -35,9 +35,9 @@
   * [Interfaces Funcionales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Interfaces-Funcionales)
     1. [Anotación @FunctionalInterface](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Anotacion-FuncionalInterface)
     1. [Paquete java.util.function](https://github.com/Tensho97/Aprende-a-Aprender/wiki/paquete-java-util-function)
-
-#### [Patrones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Patrones)
 ---
+
+### [Patrones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Patrones)
 
 * [Patrones de Comportamiento](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PatronesDeComportamiento)
   1. [Iterator](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Iterator)
@@ -75,9 +75,9 @@
   * [Programación Funcional](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Programaci%C3%B3n-Funcional)
 
 * [Herramientas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Herramientas)
+---
 
 ## [**Base de Datos**](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Base-de-Datos)
----
 
 * [Conceptos generales de Bases de datos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Conceptos-generales-BBDD)
   1. [Clave de negocio vs Clave Subrogada](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Clave-negocio-clave-subrogada)
@@ -90,9 +90,9 @@
 * [NOSQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/NOSQL)
 * [Motores de Bases de Datos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Motores-BBDD)
     1. [H2](https://github.com/Tensho97/Aprende-a-Aprender/wiki/H2)
+---
 
 ## [Cultura General](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Cultura-General)
----
 
 * [Historietas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Historietas)
   1. [The billion $ mistake](https://github.com/Tensho97/Aprende-a-Aprender/wiki/billion-$-mistake)
@@ -106,19 +106,16 @@
 1. [Modelo Teal](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Modelo-Teal)
 1. [SOLID](https://github.com/Tensho97/Aprende-a-Aprender/wiki/SOLID)
 1. [Teoría 90-9-1](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Teoría-9091)
-
+---
 
 ## [Entornos de Desarrollo](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Entornos-de-Desarrollo)
----
 
 ## [Servidores](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servidores)
----
 
 * [Servidores Web](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servidores-Web)
 * [Servidores Aplicaciones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servidores-Aplicaciones)
+---
 
 ## [Web Services](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Web-Services)
----
 
 ## [Protocolos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Protocolos)
----
