@@ -57,7 +57,14 @@ Welcome to the Wiki!
 ### [**Base de Datos**](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Base-de-Datos)
 ---
 
+* [Conceptos generales de Bases de datos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Conceptos-generales-BBDD)
+  1. [Clave de negocio vs Clave Subrogada](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Clave-negocio-clave-subrogada)
+  1. [Rollback](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Rollback)
+  1. [Slowly Changing Dimension](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Slowly-Changing-Dimension)
+  1. [DDL,DML,DCL y TCL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/DDL-DML-DCL-TCL)
+  1. [Upsert](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Upsert)
 * [SQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/SQL)
+  1. [PostgreSQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PostgreSQL)
 * [NOSQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/NOSQL)
 
 ### [Cultura General](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Cultura-General)
