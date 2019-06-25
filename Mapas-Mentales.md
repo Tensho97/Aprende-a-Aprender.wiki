@@ -4,3 +4,9 @@ Un mapa mental ayuda a **comprender y organizar** de mejor manera una idea o tem
 
 
 ![](https://i1.wp.com/visual-mapping.es/wp-content/uploads/2016/07/reglas-basicas-mapas-mentales-2.1.jpeg?resize=860%2C558)
+
+
+***
+
+***
+Autor : Julián
