@@ -1,5 +1,6 @@
 # ¿Qué es?
 ITIL (Bibloteca de Infrastructura de Tecnologías de Información) es un conjunto de conceptos y buenas prácticas usadas para la gestión de servicios de tecnologías de la información, el desarrollo de tecnologías de la información y las operaciones relacionadas con la misma en general. ITIL de descripciones detalladas de un extenso conjunto de procedimientos de gestión ideados para ayudar a las organizaciones a lograr calidad y eficiencia en las operaciones de TI. Estos procedimientos son independientes y han sido desarrollados para servir como guía que abarque toda la infraestructura, desarrollo y operaciones de TI.
+
 ![](https://www.gb-advisors.com/wp-content/uploads/2017/08/ITIL-process-esp.png)
 
 # Certificaciones
