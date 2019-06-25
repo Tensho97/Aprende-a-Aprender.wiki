@@ -24,6 +24,8 @@
     1. [Métodos de Referencia](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Metodos-De-Referencia-Lambda)
     1. [Usos de la expresiones Lambda](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Usos-de-la-expresiones-lambda)
     1. [API de Stream](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Api-Stream)
+    1. [Propiedades y características de un Stream](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Propiedades-Caracteristicas-Stream)
+    1. [Instancia de un Stream](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Instancia-Stream)
     * [Operaciones sobre colecciones de datos mediante Stream 1](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Operaciones-Colecciones-Stream1)
       1. [Filtrado de resultados](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Tipos-Expresiones-Lambda)
       1. [Mapeo de Resultados](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Mapeo-de-Resultados)
