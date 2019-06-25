@@ -17,6 +17,9 @@
     1. [Framework Google Guice](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Framework-Google-Guice)
   * [Inner Class](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Inner-Class)
     1. [Clases Anónimas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Clases-Anónimas)
+  * [Interfaces Funcionales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Interfaces-Funcionales)
+    1. [Anotación @FunctionalInterface](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Anotacion-FuncionalInterface)
+    1. [Paquete java.util.function](https://github.com/Tensho97/Aprende-a-Aprender/wiki/paquete-java-util-function)
 
 #### [Patrones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Patrones)
 ---
