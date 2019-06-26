@@ -63,7 +63,7 @@
   1. [Marker Interface](https://github.com/Tensho97/Aprende-a-Aprender/wiki/MarkerInterface)
   1. [Delegation](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Delegation)
   1. [Interface](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Interface)
-* [Conceptos Generales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Conceptos-Generales)
+### [Conceptos Generales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Conceptos-Generales)
   1. [.NET](https://github.com/Tensho97/Aprende-a-Aprender/wiki/.NET)
   1. [Boxing y Unboxing](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Boxing-y-Unboxing)
   1. [Clausura](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Clausura)
@@ -78,10 +78,10 @@
   1. [Desarrollo Dirigido por Test (TDD)](https://github.com/Tensho97/Aprende-a-Aprender/wiki/TDD---Desarrollo-Dirigido-por-Test)
   1. [Duck Typing](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Duck-Typing)
 
-* [Paradigmas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Paradigmas)
+###  [Paradigmas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Paradigmas)
   * [Programación Funcional](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Programaci%C3%B3n-Funcional)
 
-* [Herramientas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Herramientas)
+###  [Herramientas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Herramientas)
 ---
 
 ## [**Base de Datos**](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Base-de-Datos)
