@@ -55,3 +55,8 @@ public class TestSuite {
 Hay que prestarle mucha atención al @RunWith(Suite.class) con lo cual le estamos indicando que se ejecutará con la clase Suite, y luego al @Suite.SuiteClasses({ PerroTest.class, PersonaTest.class}), con lo cual le decimos que va a ejecutar los test de PerroTest y PersonaTest.
 
 ![](http://2.bp.blogspot.com/-SnU1bxg9mFc/U5CXk4MGbwI/AAAAAAAABSI/Bpvq87pDW-k/s1600/00.jpg)
+
+***
+***
+
+Autor: Julián
