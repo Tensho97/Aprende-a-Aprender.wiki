@@ -128,6 +128,9 @@
 
 ## [Entornos de Desarrollo](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Entornos-de-Desarrollo)
 
+* [Eclipse](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Eclipse)
+* [Intellij Idea](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Intellij-idea)
+
 ## [Servidores](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servidores)
 
 * [Servidores Web](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servidores-Web)
