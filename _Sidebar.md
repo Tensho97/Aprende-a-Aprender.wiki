@@ -129,6 +129,7 @@
 ## [Entornos de Desarrollo](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Entornos-de-Desarrollo)
 
 * [Eclipse](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Eclipse)
+  1. [Atajos Eclipse](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Atajos-Eclipse)
 * [Intellij Idea](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Intellij-idea)
 
 ## [Servidores](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servidores)
