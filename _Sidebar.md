@@ -131,7 +131,7 @@
 * [Eclipse](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Eclipse)
   1. [Atajos Eclipse](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Atajos-Eclipse)
 * [Intellij Idea](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Intellij-idea)
-
+  1. [Atajos Intellij Idea](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Atajos-Intellij-idea)
 ## [Servidores](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servidores)
 
 * [Servidores Web](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servidores-Web)
