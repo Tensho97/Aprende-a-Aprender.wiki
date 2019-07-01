@@ -108,6 +108,13 @@
 * [NOSQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/NOSQL)
 * [Motores de Bases de Datos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Motores-BBDD)
     1. [H2](https://github.com/Tensho97/Aprende-a-Aprender/wiki/H2)
+* [Normalización de Bases de Datos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Normalizacion-BBDD)
+  1. [Dependencia Funcional](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Dependencia-funcional)
+  1. [Dependencia Transitiva](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Dependencia-transitiva)
+* [Bases de datos Distribuidas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/BBDD-Distribuidas)
+  1. [DBlink-Conexión entre BBDD](https://github.com/Tensho97/Aprende-a-Aprender/wiki/DBlink-conexion-BBDD)
+  1. [Fragmentación](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Fragmentacion)
+  1. [Replicación](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Replicacion)
 ---
 
 ## [Cultura General](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Cultura-General)
