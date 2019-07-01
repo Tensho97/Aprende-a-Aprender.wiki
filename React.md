@@ -22,3 +22,11 @@ React Native **es una implementación híbrida de estas dos maneras**.
 
 Al desarrollar una app en React Native, **el código que escribimos es el mismo para las versiones de Android e iOS**. Sólo nos tenemos que preocupar de la lógica de negocio y de maquetar una única vez.
 
+![](https://raw.githubusercontent.com/monvillalon/react-page-layout/master/example.gif)
+
+![](https://cdn-media-1.freecodecamp.org/images/356UctzmEu8euFGJLpMVitFUDLy3LduQQTl4)
+
+***
+***
+
+Autor: Kevin
