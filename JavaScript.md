@@ -1,0 +1,1 @@
+Es un lenguaje de programación que te permite realizar actividades complejas en una página web. Te permite crear contenido nuevo y dinámico, controlar archivos multimedia, crear imágenes animadas y muchas otras cosas más. 
