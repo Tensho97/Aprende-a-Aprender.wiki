@@ -21,3 +21,8 @@ Java EE provee estándares que permiten a un servidor de aplicaciones servir com
 </p>
 
 No se debe confundir TOMCAT como un servidor de aplicaciones, ya que, solamente es un contenedor de servlets.
+
+***
+
+***
+Autor: Julián
