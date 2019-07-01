@@ -23,8 +23,8 @@ Esto se puede aplicar a varios atributos, no sólo a uno. Si tenemos el nombre d
 
 Las dependencias funcionales se representan con flechas:
 
-                                            X -> Y
-                                   Fecha de Nacimiento -> Edad
+                                               X -> Y
+                                     Fecha de Nacimiento -> Edad
 
 <p align="center">
   <img src="https://gemagutsan.files.wordpress.com/2011/03/b-es-funcionalmente-dependiente-de-a.png">
