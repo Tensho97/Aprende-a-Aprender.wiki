@@ -11,7 +11,7 @@ Este tipo de almacenamiento de información **surge, en gran parte, del problema
 
 ## Desventajas
 
-* **Fiabilidad:** La mayoría de las bases de datos NoSQL no admiten funciones de fiabilidad, que son soportadas por sistemas de bases de datos relacionales. Estas características de fiabilidad pueden resumirse en: **“atomicidad, consistencia, aislamiento y durabilidad.” (ACID) **Esto también significa que las bases de datos NoSQL, que no soportan esas características, ofrecen consistencia para el rendimiento y la escalabilidad.
+* **Fiabilidad:** La mayoría de las bases de datos NoSQL no admiten funciones de fiabilidad, que son soportadas por sistemas de bases de datos relacionales. Estas características de fiabilidad pueden resumirse en: “**atomicidad, consistencia, aislamiento y durabilidad.**” (ACID) Esto también significa que las bases de datos NoSQL, que no soportan esas características, ofrecen consistencia para el rendimiento y la escalabilidad.
 * **Compatibilidad**.  A diferencia de las bases de datos relacionales, que comparten ciertos estándares, **las bases de datos NoSQL tienen pocas normas en común. Cada base de datos NoSQL tiene su propia API,** las interfaces de consultas son únicas y tienen peculiaridades 
 
 ## NoSQL vs. Bases de datos relacionales
