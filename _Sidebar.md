@@ -120,6 +120,7 @@
 * [SQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/SQL)
   1. [PostgreSQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PostgreSQL)
 * [NOSQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/NOSQL)
+  1. [Tipos de almacenamiento de datos NoSQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Tipos-de-almacenamiento-de-datos-NoSQL)
 * [Motores de Bases de Datos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Motores-BBDD)
     1. [H2](https://github.com/Tensho97/Aprende-a-Aprender/wiki/H2)
 * [Normalización de Bases de Datos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Normalizacion-BBDD)
