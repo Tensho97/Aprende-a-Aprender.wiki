@@ -172,7 +172,7 @@
     1. [Spring Security](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Spring-Security)
     1. [Spring Stereotypes y anotaciones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Spring-Stereotypes-anotaciones)
 
-  1. [Angular](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Angular)
+  * [Angular](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Angular)
 
 ## [Web Services](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Web-Services)
 * [REST](https://github.com/Tensho97/Aprende-a-Aprender/wiki/REST)
