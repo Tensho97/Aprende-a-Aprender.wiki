@@ -1,4 +1,4 @@
-Las bases de datos NoSQL son una forma de **almacenamiento no estructurado**, es decir, no tienen una estructura de tabla fija como podemos encontrar en las base de datos relaiconales.
+Las bases de datos NoSQL son una forma de **almacenamiento no estructurado**, es decir, no tienen una estructura de tabla fija como podemos encontrar en las base de datos relacionales.
 
 Este tipo de almacenamiento de información **surge, en gran parte, del problema de escalabilidad de SQL**, dado que cada vez se recopilan más datos y cada vez son más los usuarios que acceden a los datos al mismo tiempo. Este interés, y la necesidad de **procesar grandes volumenes de información**, dio lugar a nuevas **soluciones donde se prima la escalabilidad  y rendimiento**.
 
