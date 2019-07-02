@@ -1,4 +1,4 @@
-WSDL describe la interfaz pública a los services Web. Está basado en XML y describe la forma de comunicación, es decir, los requisitos del portocolo y los formatos de los menssaje necesarios para interactuar con los servicios listados en su catálago. Las operaciones y mensajes que soporta se describen en abstractoy se ligan después al protocolo concreto de red y al formato del mensaje.
+**WSDL** describe **la interfaz pública a los services Web**. Está **basado en XML** y **describe la forma de comunicación**, es decir, **los requisitos del protocolo y los formatos de los mensaje necesarios para interactuar con los servicios listados en su catálogo**. Las operaciones y mensajes que soporta se describen en abstracto y se ligan después al protocolo concreto de red y al formato del mensaje.
 
 WSDL se usa a menudo en combinación con SOAP y XML Schema.
 
