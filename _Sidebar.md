@@ -174,6 +174,10 @@
     1. [Spring Stereotypes y anotaciones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Spring-Stereotypes-anotaciones)
 
   * [Angular](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Angular)
+  * [Apache Shiro](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Apache-Shiro)
+    1. [Autenticación](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Autenticacion-Shiro)
+    1. [Autorización](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Autorizacion-Shiro)
+    1. [Session Manager](https://github.com/Tensho97/Aprende-a-Aprender/wiki/SessionManager-Shiro)
 
 ## [Web Services](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Web-Services)
 * [REST](https://github.com/Tensho97/Aprende-a-Aprender/wiki/REST)
