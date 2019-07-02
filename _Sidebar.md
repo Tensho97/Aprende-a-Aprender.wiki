@@ -89,6 +89,7 @@
   1. [Tail Call Optimization](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Tail-Call-Optimization)
   1. [Desarrollo Dirigido por Test (TDD)](https://github.com/Tensho97/Aprende-a-Aprender/wiki/TDD---Desarrollo-Dirigido-por-Test)
   1. [Duck Typing](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Duck-Typing)
+  1. [Interfaz Fluida](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Interfaz-Fluida)
 ---
 
 ###  [Paradigmas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Paradigmas)
