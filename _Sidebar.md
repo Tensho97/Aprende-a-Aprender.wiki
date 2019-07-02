@@ -90,6 +90,9 @@
   1. [Desarrollo Dirigido por Test (TDD)](https://github.com/Tensho97/Aprende-a-Aprender/wiki/TDD---Desarrollo-Dirigido-por-Test)
   1. [Duck Typing](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Duck-Typing)
   1. [Interfaz Fluida](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Interfaz-Fluida)
+  * [Caché](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Cache)
+    1. [Arquitecturas para el almacenamiento en caché](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Arquitecturas-almacenamiento-cache)
+    1. [Caché vs Buffer](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Cache-Buffer)
 ---
 
 ###  [Paradigmas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Paradigmas)
