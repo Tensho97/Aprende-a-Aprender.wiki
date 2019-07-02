@@ -50,3 +50,7 @@ Este tipo de almacenamiento de información **surge, en gran parte, del problema
 </table>
 
 
+***
+***
+
+Autor: Richard
