@@ -24,3 +24,8 @@ El resultado será:
 <p align="center">
   <img src="https://www.arquitecturajava.com/wp-content/uploads/002tiff.png">
 </p>
+
+***
+***
+
+Autor: Richard
