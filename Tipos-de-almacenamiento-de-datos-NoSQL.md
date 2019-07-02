@@ -1,5 +1,7 @@
 Dependiendo de la forma en la que almacenen la información, nos podemos encontrar los siguientes tipos de bases de datos NoSQL.
 
+![Diferentes tipos de base de datos](https://www.developpez.net/forums/attachments/p424833d1/a/a/a)
+
 ## Bases de datos clave – valor (Key Value Store)
  las bases de datos NoSQL de valor-clave hacen hincapié en la simplicidad y son muy útiles para acelerar una aplicación que admita el procesamiento de alta velocidad de lectura y escritura de datos no transaccionales. Los valores almacenados pueden ser cualquier tipo de objeto binario (texto, video, documento JSON, etc.) y se accede a través de una clave. 
 
@@ -29,4 +31,4 @@ forma que cada tabla tenga una sola columna y cada relación dos.
 Algunos ejemplos de este tipo son Neo4j, InfoGrid o Virtuoso.
 
 
-![Diferentes tipos de base de datos](https://www.developpez.net/forums/attachments/p424833d1/a/a/a)
+
