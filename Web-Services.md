@@ -9,7 +9,7 @@ En la arquitectura de servicios web existen tres partes: proveedor de servicios 
 </p>
 
 ## Indice
-* REST
-* SOAP
+* [REST](https://github.com/Tensho97/Aprende-a-Aprender/wiki/REST)
+* [SOAP](https://github.com/Tensho97/Aprende-a-Aprender/wiki/SOAP)
 * XML y JSON
   1. WSDL
