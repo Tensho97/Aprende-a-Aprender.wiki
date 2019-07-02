@@ -107,6 +107,8 @@
   1. [Slowly Changing Dimension](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Slowly-Changing-Dimension)
   1. [DDL,DML,DCL y TCL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/DDL-DML-DCL-TCL)
   1. [Upsert](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Upsert)
+* [Tablas Temporales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Tablas-Temporales)
+  1. [Tablas Bitemporales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Tablas-Bitemporales)
 * [SQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/SQL)
   1. [PostgreSQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PostgreSQL)
 * [NOSQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/NOSQL)
