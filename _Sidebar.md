@@ -175,6 +175,10 @@
   1. [Angular](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Angular)
 
 ## [Web Services](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Web-Services)
+* [REST](https://github.com/Tensho97/Aprende-a-Aprender/wiki/REST)
+* [SOAP](https://github.com/Tensho97/Aprende-a-Aprender/wiki/SOAP)
+* [XML y JSON](https://github.com/Tensho97/Aprende-a-Aprender/wiki/XML-y-JSON)
+  1. [WSDL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/WSDL)
 
 ## [Protocolos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Protocolos)
 
