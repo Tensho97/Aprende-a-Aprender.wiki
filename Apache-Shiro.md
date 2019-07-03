@@ -14,6 +14,11 @@ Este objeto contiene el método _'login()'_, que coge las credenciales del usuar
   <img src="https://shiro.apache.org/assets/images/ShiroBasicArchitecture.png">
 </p>
 
+## Relacionado
+* [Autenticación](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Autenticacion-Shiro)
+* [Autorización](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Autorizacion-Shiro)
+* [Session Manager](https://github.com/Tensho97/Aprende-a-Aprender/wiki/SessionManager-Shiro)
+
 ***
 ***
 
