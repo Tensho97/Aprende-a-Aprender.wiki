@@ -1,4 +1,4 @@
-Java Util Function
+# Java Util Function
 
 El paquete java.util.function en Java 8 contiene muchas interfaces funcionales integradas como:
 * Predicate: Esta interfaz tiene una prueba de método abstracto que da un valor booleano como resultado para el argumento especificado.
