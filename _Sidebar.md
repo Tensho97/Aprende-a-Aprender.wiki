@@ -90,17 +90,17 @@
 ## [Entornos de Desarrollo](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Entornos-de-Desarrollo)
 
 * [Eclipse](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Eclipse)
-  1. [Atajos Eclipse](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Atajos-Eclipse)
+  * [Atajos Eclipse](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Atajos-Eclipse)
 * [Intellij Idea](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Intellij-idea)
-  1. [Atajos Intellij Idea](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Atajos-Intellij-idea)
+  * [Atajos Intellij Idea](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Atajos-Intellij-idea)
+---
+
 ## [Servidores](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servidores)
 
 * [Servidores Web](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servidores-Web)
-    * [Tomcat](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Tomcat)
-      1. [Instalación](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Instalaci%C3%B3n-Tomcat)
 * [Servidores Aplicaciones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servidores-Aplicaciones)
-    1. [Qué es JBoss?](https://github.com/Tensho97/Aprende-a-Aprender/wiki/%C2%BFQu%C3%A9-es-JBoss%3F)
 ---
+
 ## [Frameworks](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Frameworks)
   1. [Framework Google Guice](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Framework-Google-Guice)
   * [Spring](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Spring)
