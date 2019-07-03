@@ -18,7 +18,6 @@
   * [Google Guava](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Google-Guava)
   * [Excepciones Java](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Excepciones-Java)
   * [Genéricos Java](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Genéricos-Java)
-    1. [Super y Extends en Genéricos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Super-Extends-Genéricos)
   * [FrameWorks](https://github.com/Tensho97/Aprende-a-Aprender/wiki/FrameWorks)
     1. [Framework Google Guice](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Framework-Google-Guice)
   * [Inner Class](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Inner-Class)
