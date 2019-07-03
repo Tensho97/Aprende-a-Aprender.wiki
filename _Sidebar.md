@@ -2,7 +2,7 @@
 
 ## [**Programación**](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Programacion)
 
-### [Lenguajes](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Lenguajes)
+### :books: [Lenguajes](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Lenguajes)
 
 * [Java](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Java)
   * [JLS](https://github.com/Tensho97/Aprende-a-Aprender/wiki/JLS)
@@ -24,14 +24,14 @@
   * [React](https://github.com/Tensho97/Aprende-a-Aprender/wiki/React)
   * [Tutorial](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Tutorial)
 
-### [Patrones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Patrones)
+### :books: [Patrones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Patrones)
 
 * [Patrones de Comportamiento](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PatronesDeComportamiento)
 * [Patrones de Creación](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PatronesDeCreacion) 
 * [Patrones Estructurales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PatronesEstructurales)
 * [Patrones  Fundamentales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PatronesFundamentales)
 
-### [Conceptos Generales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Conceptos-Generales)
+### :books: [Conceptos Generales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Conceptos-Generales)
 * [.NET](https://github.com/Tensho97/Aprende-a-Aprender/wiki/.NET)
 * [Boxing y Unboxing](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Boxing-y-Unboxing)
 * [Clausura](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Clausura)
@@ -48,10 +48,10 @@
 * [Interfaz Fluida](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Interfaz-Fluida)
 * [Caché](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Cache)
 
-###  [Paradigmas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Paradigmas)
+### :books: [Paradigmas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Paradigmas)
 * [Programación Funcional](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Programaci%C3%B3n-Funcional)
 
-###  [Herramientas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Herramientas)
+### :books: [Herramientas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Herramientas)
 * [Maven](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Maven)
 
 ## [**Base de Datos**](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Base-de-Datos)
@@ -91,7 +91,7 @@
 * [Servidores Aplicaciones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servidores-Aplicaciones)
 
 ## [Frameworks](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Frameworks)
-  1. [Framework Google Guice](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Framework-Google-Guice)
+  * [Framework Google Guice](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Framework-Google-Guice)
   * [Spring](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Spring)
   * [Angular](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Angular)
   * [Apache Shiro](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Apache-Shiro)   
