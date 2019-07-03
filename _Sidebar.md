@@ -64,11 +64,10 @@
 ## [**Base de Datos**](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Base-de-Datos)
 
 * [Conceptos generales de Bases de datos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Conceptos-generales-BBDD)
-* [Tablas Temporales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Tablas-Temporales) 
 * [SQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/SQL) 
 * [NOSQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/NOSQL)
 * [Motores de Bases de Datos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Motores-BBDD)  
-* [Normalización de Bases de Datos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Normalizacion-BBDD)
+
 * [Bases de datos Distribuidas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/BBDD-Distribuidas)
 ---
 
@@ -105,18 +104,7 @@
 ## [Frameworks](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Frameworks)
   1. [Framework Google Guice](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Framework-Google-Guice)
   * [Spring](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Spring)
-    1. [Beans en Spring](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Beans-Spring)
-    1. [DispatcherServlet](https://github.com/Tensho97/Aprende-a-Aprender/wiki/DispatcherServlet)
-    1. [Inyección de dependencias](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Inyeccion-dependencias)
-    1. [Inversión de Control (IoC)](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Inversion-control)
-    1. [Servlet](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servlet)
-    * [Spring Cache Abstraction](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Spring-Cache-Abstraction)
-      1. [Configuración de caché](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Configuracion-cache)
-      1. [Declaración de caché](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Declaracion-cache)
-      1. [Transacciones y caché](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Transacciones-cache)
-    1. [Spring Hibernate](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Spring-Hibernate)
-    1. [Spring Security](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Spring-Security)
-    1. [Spring Stereotypes y anotaciones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Spring-Stereotypes-anotaciones)
+   
 
   * [Angular](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Angular)
   * [Apache Shiro](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Apache-Shiro)
