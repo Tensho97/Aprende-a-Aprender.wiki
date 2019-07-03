@@ -1,4 +1,4 @@
-La anotación @FunctionalInterface se utiliza para **garantizar que la interfaz funcional no puede tener más de un método abstracto**. 
+La anotación `@FunctionalInterface` se utiliza para **garantizar que la interfaz funcional no puede tener más de un método abstracto**. 
 En caso de que haya más de un método abstracto presente, el compilador nos presentará el siguiente mensaje de error: _Unexpected @FunctionalInterface annotation_.
 
 No es obligatorio utilizar esta anotación, pero sí es muy recomendable.
