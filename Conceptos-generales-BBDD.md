@@ -2,6 +2,7 @@
 
 ## Sumario
 
+* [Tablas Temporales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Tablas-Temporales) 
 * [Clave de negocio vs Clave Subrogada](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Clave-negocio-clave-subrogada)
 * [Rollback](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Rollback)
 * [Slowly Changing Dimension](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Slowly-Changing-Dimension)
