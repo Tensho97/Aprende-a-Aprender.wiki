@@ -11,19 +11,19 @@ Uno de los conceptos de la programación funcional habla de que las **funciones 
 
 ## Sumario
 * [Introduccion a las expresiones Lambda](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Introduccion-La-Expresiones-Lambda)
-  * [Interfaces Funcionales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Interfaces-Funcionales-Lambda)
-  * [Tipos de Expresiones Lambda](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Tipos-Expresiones-Lambda)
-  * [Métodos de Referencia](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Metodos-De-Referencia-Lambda)
-  * [Usos de la expresiones Lambda](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Usos-de-la-expresiones-lambda)
-  * [API de Stream](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Api-Stream)
-  * [Propiedades y características de un Stream](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Propiedades-Caracteristicas-Stream)
-  * [Instancia de un Stream](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Instancia-Stream)
-  * [Operaciones sobre colecciones de datos mediante Stream 1](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Operaciones-Colecciones-Stream1)
-    * [Filtrado de resultados](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Filtrado-de-Resultados)
-    * [Mapeo de Resultados](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Mapeo-de-Resultados)
-    * [Operaciones Terminales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Operaciones-Terminales)
-  * [Operaciones sobre colleciones de datos mediante Stream 2](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Operaciones-Colecciones-Stream2)
-  * [Información Adicional](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Informacion-Adicional)
+* [Interfaces Funcionales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Interfaces-Funcionales-Lambda)
+* [Tipos de Expresiones Lambda](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Tipos-Expresiones-Lambda)
+* [Métodos de Referencia](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Metodos-De-Referencia-Lambda)
+* [Usos de la expresiones Lambda](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Usos-de-la-expresiones-lambda)
+* [API de Stream](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Api-Stream)
+* [Propiedades y características de un Stream](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Propiedades-Caracteristicas-Stream)
+* [Instancia de un Stream](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Instancia-Stream)
+* [Operaciones sobre colecciones de datos mediante Stream 1](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Operaciones-Colecciones-Stream1)
+  * [Filtrado de resultados](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Filtrado-de-Resultados)
+  * [Mapeo de Resultados](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Mapeo-de-Resultados)
+  * [Operaciones Terminales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Operaciones-Terminales)
+* [Operaciones sobre colleciones de datos mediante Stream 2](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Operaciones-Colecciones-Stream2)
+* [Información Adicional](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Informacion-Adicional)
 
 ***
 ***
