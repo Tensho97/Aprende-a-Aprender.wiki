@@ -59,35 +59,17 @@
 
 ###  [Herramientas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Herramientas)
 * [Maven](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Maven)
-  1. [Dependencias Transitivas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Dependencias-transitivas)
-  1. [Fichero POM](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Fichero-POM)
-  1. [Instalación](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Instalaci%C3%B3n-Maven)
-  1. [MVN](https://github.com/Tensho97/Aprende-a-Aprender/wiki/MVN)
 ---
 
 ## [**Base de Datos**](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Base-de-Datos)
 
 * [Conceptos generales de Bases de datos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Conceptos-generales-BBDD)
-  1. [Clave de negocio vs Clave Subrogada](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Clave-negocio-clave-subrogada)
-  1. [Rollback](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Rollback)
-  1. [Slowly Changing Dimension](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Slowly-Changing-Dimension)
-  1. [DDL,DML,DCL y TCL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/DDL-DML-DCL-TCL)
-  1. [Upsert](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Upsert)
-* [Tablas Temporales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Tablas-Temporales)
-  1. [Tablas Bitemporales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Tablas-Bitemporales)
-* [SQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/SQL)
-  1. [PostgreSQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PostgreSQL)
+* [Tablas Temporales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Tablas-Temporales) 
+* [SQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/SQL) 
 * [NOSQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/NOSQL)
-  1. [Tipos de almacenamiento de datos NoSQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Tipos-de-almacenamiento-de-datos-NoSQL)
-* [Motores de Bases de Datos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Motores-BBDD)
-    1. [H2](https://github.com/Tensho97/Aprende-a-Aprender/wiki/H2)
+* [Motores de Bases de Datos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Motores-BBDD)  
 * [Normalización de Bases de Datos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Normalizacion-BBDD)
-  1. [Dependencia Funcional](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Dependencia-funcional)
-  1. [Dependencia Transitiva](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Dependencia-transitiva)
 * [Bases de datos Distribuidas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/BBDD-Distribuidas)
-  1. [DBlink-Conexión entre BBDD](https://github.com/Tensho97/Aprende-a-Aprender/wiki/DBlink-conexion-BBDD)
-  1. [Fragmentación](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Fragmentacion)
-  1. [Replicación](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Replicacion)
 ---
 
 ## [Cultura General](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Cultura-General)
