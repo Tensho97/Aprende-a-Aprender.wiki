@@ -11,8 +11,11 @@ La superclase de todas las clases de excepción es Throwable, de la cual derivan
 
 ![](http://dis.um.es/~lopezquesada/documentos/IES_1213/IAW/curso/UT3/ActividadesAlumnos/2/images/clase1.jpg)
 
+## Relacionado
+
+* [Jerarquía de Excepciones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Jerarquía-Excepciones)
+ 
 
 ***
-
 ***
 Autor : Julián
