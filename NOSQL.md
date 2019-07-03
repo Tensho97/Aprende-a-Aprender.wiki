@@ -49,6 +49,9 @@ Este tipo de almacenamiento de información **surge, en gran parte, del problema
   </tr>
 </table>
 
+## Relacionado
+
+* [Tipos de almacenamiento de datos NoSQL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Tipos-de-almacenamiento-de-datos-NoSQL)
 
 ***
 ***
