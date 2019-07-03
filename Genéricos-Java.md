@@ -76,8 +76,10 @@ Por convención , los nombres de los tipos de parámetros se escriben como una l
 * K= key
 * V = value
 
+## Relacionado
+
+* [Super y Extends en Genéricos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Super-Extends-Genéricos)
 
 ***
-
 ***
 Autor : Julián
