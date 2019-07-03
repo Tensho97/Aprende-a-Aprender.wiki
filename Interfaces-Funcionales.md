@@ -42,9 +42,11 @@ Salida: Nuevo hilo creado
 ***
 El código queda más limpio, directo e intuitivo que en el anterior caso.
 
+## Relacionado
+
+* [Anotación @FunctionalInterface](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Anotacion-FuncionalInterface)
+* [Paquete java.util.function](https://github.com/Tensho97/Aprende-a-Aprender/wiki/paquete-java-util-function)
 
 ***
-
-
 ***
 Autora : Andrea
