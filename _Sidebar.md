@@ -12,7 +12,7 @@
     * [Message-Driven Beans](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Message-Driven-Beans)
       1. [Reglas de Programación MDB](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Reglas-Programacion-MDB)
     1. [Modelo Publicación/Subscripción](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Modelo-Publicacion-Subscripcion)
-    1. [Modelo Punto a Punto](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Modelo-Punto-Punto)
+    1. [Modelo Punto a Punto](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Modelo-Punto-a-Punto)
     1. [MOM](https://github.com/Tensho97/Aprende-a-Aprender/wiki/MOM)
   * [JUnit](https://github.com/Tensho97/Aprende-a-Aprender/wiki/JUnit)
     1. [JUnit - Test Suite](https://github.com/Tensho97/Aprende-a-Aprender/wiki/JUnit-TestSuite)
