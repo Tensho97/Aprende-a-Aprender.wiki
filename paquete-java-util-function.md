@@ -1,3 +1,5 @@
+Java Util Function
+
 El paquete java.util.function en Java 8 contiene muchas interfaces funcionales integradas como:
 * Predicate: Esta interfaz tiene una prueba de método abstracto que da un valor booleano como resultado para el argumento especificado.
 
@@ -30,32 +32,34 @@ public interface Function {
 
 Vamos a hacer un pequeño ejemplo con una de estas interfaces funcionales. En este caso, usaremos la interfaz **Predicate**:
 
-```java
+ ```java
 
-import java.util.*; 
-import java.util.function.Predicate; 
-  
-class Test { 
-    public static void main(String args[]) { 
-  
-        List<String> nombres = Arrays.asList("Gonzalo","Guille","gamora","Kevin","Gabino"); 
-  
-        Predicate<String> p = (s)->s.startsWith("G"); 
-         
-        for (String st:nombres) { 
-           
-            if (p.test(st)) 
-                System.out.println(st); 
-        } 
-    } 
-}
+ import java.util.*; 
+ import java.util.function.Predicate; 
+   
+ class Test { 
+     public static void main(String args[]) { 
+   
+         List<String> nombres = Arrays.asList("Gonzalo","Guille","gamora","Kevin","Gabino"); 
+   
+         Predicate<String> p = (s)->s.startsWith("G"); 
+          
+         for (String st:nombres) { 
+            
+             if (p.test(st)) 
+                 System.out.println(st); 
+         } 
+     } 
+ }
 
-```
+ ```
 
-Salida: Gonzalo Guille Gabino 
+ **Devuelve**: Gonzalo Guille Gabino 
 
 ***
-Este paquete tiene muchas más interfaces, aquí solo vienen citadas tres. Si estás interesado en conocer más, te invitamos a que visites esta [página](https://docs.oracle.com/javase/8/docs/api/java/util/function/package-summary.html):
+Este paquete tiene muchas más interfaces, aquí solo vienen citadas tres. Si estás interesado en conocer más, te invitamos a que visites esta página:
+
+* [Java Util Function](https://docs.oracle.com/javase/8/docs/api/java/util/function/package-summary.html)
 
 
 ***
