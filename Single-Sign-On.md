@@ -32,7 +32,7 @@ Es una de las formas más nuevas de realizar tareas de SSO. Corresponde a una so
 
 Las implementaciones de este tipo cuentan más como **sistemas de autenticación distribuidos**, ya que **cada aplicación necesita autenticarse contra el servidor** OpenID.
 
-* **Kerberos**
+* **[Kerberos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Kerberos)**
 
 Es un método **muy conocido y robusto para externalizar la autenticación**. Los **usuarios** se registran en un servidor y **obtienen un ticket** (TGT, del término ticket-granting ticket), el cual **es usado por las aplicaciones cliente para obtener acceso**.
 
