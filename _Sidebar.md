@@ -17,7 +17,6 @@
   * [Class Loader](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Class-Loader)
   * [Google Guava](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Google-Guava)
   * [Excepciones Java](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Excepciones-Java)
-    1. [Jerarquía de Excepciones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Jerarquía-Excepciones)
   * [Genéricos Java](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Genéricos-Java)
     1. [Super y Extends en Genéricos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Super-Extends-Genéricos)
   * [FrameWorks](https://github.com/Tensho97/Aprende-a-Aprender/wiki/FrameWorks)
