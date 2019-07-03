@@ -202,6 +202,9 @@ public class TestSuite {
 
 }
 ```
+## Relacionado
+
+* [JUnit - Test Suite](https://github.com/Tensho97/Aprende-a-Aprender/wiki/JUnit-TestSuite)
 
 ***
 ***
