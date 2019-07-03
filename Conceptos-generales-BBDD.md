@@ -1,4 +1,6 @@
-# Sumario
+# Bases de Datos - Conceptos Generales
+
+## Sumario
 
 * [Clave de negocio vs Clave Subrogada](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Clave-negocio-clave-subrogada)
 * [Rollback](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Rollback)
