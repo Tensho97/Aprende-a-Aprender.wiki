@@ -19,6 +19,12 @@ El uso de caché por parte de las aplicaciones tendrá las siguientes caracterí
 
 * **Debe estar justificado:** El empleo de caché implica un cierto uso de recursos, tanto en memoria como en comunicaciones, por lo que sólo se debe hacer uso de mecanismos de caché cuando el coste de procesamiento, recuperación o recurrencia de esos datos suponga un beneficio claro.
 
+
+## Relacionado
+
+  * [Arquitecturas para el almacenamiento en caché](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Arquitecturas-almacenamiento-cache)
+  * [Caché vs Buffer](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Cache-Buffer)
+
 ***
 ***
 
