@@ -1,8 +1,6 @@
-
 # INDICE
 
 ## [**Programación**](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Programacion)
-
 
 ### [Lenguajes](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Lenguajes)
 
@@ -25,7 +23,6 @@
 * [JavaScript](https://github.com/Tensho97/Aprende-a-Aprender/wiki/JavaScript)
   * [React](https://github.com/Tensho97/Aprende-a-Aprender/wiki/React)
   * [Tutorial](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Tutorial)
----
 
 ### [Patrones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Patrones)
 
@@ -33,7 +30,6 @@
 * [Patrones de Creación](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PatronesDeCreacion) 
 * [Patrones Estructurales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PatronesEstructurales)
 * [Patrones  Fundamentales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/PatronesFundamentales)
----
 
 ### [Conceptos Generales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Conceptos-Generales)
 * [.NET](https://github.com/Tensho97/Aprende-a-Aprender/wiki/.NET)
@@ -51,15 +47,12 @@
 * [Duck Typing](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Duck-Typing)
 * [Interfaz Fluida](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Interfaz-Fluida)
 * [Caché](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Cache)
----
 
 ###  [Paradigmas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Paradigmas)
-  * [Programación Funcional](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Programaci%C3%B3n-Funcional)
----
+* [Programación Funcional](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Programaci%C3%B3n-Funcional)
 
 ###  [Herramientas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Herramientas)
 * [Maven](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Maven)
----
 
 ## [**Base de Datos**](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Base-de-Datos)
 
@@ -69,7 +62,6 @@
 * [Motores de Bases de Datos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Motores-BBDD)  
 
 * [Bases de datos Distribuidas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/BBDD-Distribuidas)
----
 
 ## [Cultura General](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Cultura-General)
 
@@ -85,7 +77,6 @@
 * [Modelo Teal](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Modelo-Teal)
 * [SOLID](https://github.com/Tensho97/Aprende-a-Aprender/wiki/SOLID)
 * [Teoría 90-9-1](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Teoría-9091)
----
 
 ## [Entornos de Desarrollo](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Entornos-de-Desarrollo)
 
@@ -93,13 +84,11 @@
   * [Atajos Eclipse](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Atajos-Eclipse)
 * [Intellij Idea](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Intellij-idea)
   * [Atajos Intellij Idea](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Atajos-Intellij-idea)
----
 
 ## [Servidores](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servidores)
 
 * [Servidores Web](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servidores-Web)
 * [Servidores Aplicaciones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servidores-Aplicaciones)
----
 
 ## [Frameworks](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Frameworks)
   1. [Framework Google Guice](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Framework-Google-Guice)
