@@ -25,6 +25,11 @@ SELECT * FROM #TablaTemporal
 ```
 A la hora de trabajar no tenemos prácticamente limitaciones con las tablas temporales (una de las limitaciones por ejemplo es que no podemos poner restricciones del tipo FOREING KEY).
 
+## Relacionado
+
+* [Tablas Bitemporales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Tablas-Bitemporales)
+
+
 ***
 ***
 
