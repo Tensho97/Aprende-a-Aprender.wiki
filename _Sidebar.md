@@ -104,22 +104,17 @@
 ## [Frameworks](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Frameworks)
   1. [Framework Google Guice](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Framework-Google-Guice)
   * [Spring](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Spring)
-   
-
   * [Angular](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Angular)
-  * [Apache Shiro](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Apache-Shiro)
-    1. [Autenticación](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Autenticacion-Shiro)
-    1. [Autorización](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Autorizacion-Shiro)
-    1. [Session Manager](https://github.com/Tensho97/Aprende-a-Aprender/wiki/SessionManager-Shiro)
+  * [Apache Shiro](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Apache-Shiro)   
 
 ## [Web Services](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Web-Services)
+
 * [REST](https://github.com/Tensho97/Aprende-a-Aprender/wiki/REST)
 * [SOAP](https://github.com/Tensho97/Aprende-a-Aprender/wiki/SOAP)
 * [XML y JSON](https://github.com/Tensho97/Aprende-a-Aprender/wiki/XML-y-JSON)
-  1. [WSDL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/WSDL)
+  * [WSDL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/WSDL)
 
 ## [Protocolos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Protocolos)
 
 * [Protocolos de Autenticación](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Protocolos-Autenticacion)
   * [Single Sign On](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Single-Sign-On)
-    1. [Kerberos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Kerberos)
