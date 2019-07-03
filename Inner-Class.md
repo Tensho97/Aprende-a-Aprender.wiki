@@ -68,6 +68,9 @@ while ( (o = i.siguiente()) != null) {
     . . .
 }
 ```
+## Relacionado
+
+* [Clases Anónimas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Clases-Anónimas)
 
 ***
 ***
