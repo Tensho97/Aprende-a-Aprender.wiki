@@ -34,8 +34,6 @@ Existen dos modelos/dominios/APIs de mensajería:
 
 * [Message-Driven Beans](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Message-Driven-Beans)
   * [Reglas de Programación MDB](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Reglas-Programacion-MDB)
-* [Modelo Publicación/Subscripción](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Modelo-Publicacion-Subscripcion)
-* [Modelo Punto a Punto](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Modelo-Punto-a-Punto)
 * [MOM](https://github.com/Tensho97/Aprende-a-Aprender/wiki/MOM)
 
 ***
