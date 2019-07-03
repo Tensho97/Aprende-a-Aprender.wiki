@@ -30,7 +30,7 @@ Maven nos provee de un repositorio donde alojar, mantener y distribuir los artef
 
 ### Indice
 
-*  [Dependencias Transitivas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Dependencias-transitivas)
-*  [Fichero POM](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Fichero-POM)
-*  [Instalación](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Instalaci%C3%B3n-Maven)
-*  [MVN](https://github.com/Tensho97/Aprende-a-Aprender/wiki/M-V-N)
+* [Dependencias Transitivas](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Dependencias-transitivas)
+* [Fichero POM](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Fichero-POM)
+* [Instalación](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Instalaci%C3%B3n-Maven)
+* [MVN](https://github.com/Tensho97/Aprende-a-Aprender/wiki/MVN)
