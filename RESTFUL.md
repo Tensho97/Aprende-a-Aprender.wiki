@@ -1,4 +1,4 @@
-REST es una **interfaz para conectar varios sistemas basados en el protocolo HTTP** y nos sirve para **obtener y generar datos y operaciones**, devolviendo esos datos en formatos muy específicos, como XML Y JSON.
+Los servicios restful proporcionan una **interfaz para conectar varios sistemas basados en el protocolo HTTP** y nos sirve para **obtener y generar datos y operaciones**, devolviendo esos datos en formatos muy específicos, como XML Y JSON.
 
 El formato más usado en la actualidad es el formato **JSON**, ya que es más ligero y legible en comparación al formato XML. Elegir uno u otro será cuestión de la lógica y necesidades de cada proyecto.
 
