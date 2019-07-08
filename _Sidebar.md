@@ -98,7 +98,7 @@
 
 ## [:paperclip: Web Services](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Web-Services)
 
-* [REST](https://github.com/Tensho97/Aprende-a-Aprender/wiki/REST)
+* [REST](https://github.com/Tensho97/Aprende-a-Aprender/wiki/RESTFUL)
 * [SOAP](https://github.com/Tensho97/Aprende-a-Aprender/wiki/SOAP)
 * [XML y JSON](https://github.com/Tensho97/Aprende-a-Aprender/wiki/XML-y-JSON)
   * [WSDL](https://github.com/Tensho97/Aprende-a-Aprender/wiki/WSDL)
