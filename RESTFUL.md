@@ -8,7 +8,7 @@ Cuando hablamos de SOAP hablamos de una arquitectura divididas por niveles que s
 
 REST llega a solucionar esa complejidad que añadía SOAP, haciendo mucho más fácil el desarrollo de una **API REST**.
 
-```java
+```json
 {
 	"id": 1001,
 	"category": {
