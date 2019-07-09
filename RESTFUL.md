@@ -1,12 +1,110 @@
 Los servicios restful proporcionan una **interfaz para conectar varios sistemas basados en el protocolo HTTP** y nos sirve para **obtener y generar datos y operaciones**, devolviendo esos datos en formatos muy específicos, como XML Y JSON.
 
-El formato más usado en la actualidad es el formato **JSON**, ya que es más ligero y legible en comparación al formato XML. Elegir uno u otro será cuestión de la lógica y necesidades de cada proyecto.
+En una aplicación RESTful la comunicación entre dispositivos se define en base a los principios arquitectónicos que estable REST. Basicamente, REST nos indica como debe comunicarse una cliente con un servidor, especificando cosas como:
 
-REST se apoya en HTTP, los verbos que utiliza son exactamente los mismos, con ellos se puede hacer **GET**, **POST**, **PUT** y **DELETE**. De aquí surge una **alternativa a SOAP**.
+* Las operaciones a realizar
+* La Estructura de la URI
+* Tratamiendo de errores
+* El formato de los datos
+* El estado de la aplicación
+* Cache
+* Etc.
 
-Cuando hablamos de SOAP hablamos de una arquitectura divididas por niveles que se utilizaba para hacer un servicio, es más complejo de montar como de gestionar y solo trabajaba con XML.
+![Rest](https://i.ytimg.com/vi/LooL6_chvN4/maxresdefault.jpg)
 
-REST llega a solucionar esa complejidad que añadía SOAP, haciendo mucho más fácil el desarrollo de una **API REST**.
+### Las operaciones a realizar
+
+A continuación se exponen los 4 principales métodos HTTP.
+
+<table>
+  <tr>
+    <th>Método HTTP</th>
+    <th>Descripción</th>
+    <th>Metodo CRUD</th>
+    <th>Metodo SQL</th>
+  </tr>
+  <tr>
+    <th>GET</th>
+    <td>Lectura de datos del servidor</td>
+    <td>Read</td>
+    <td>SELECT</td>
+  </tr>
+  <tr>
+    <th>POST</th>
+    <td>Añadir datos al servidor</td>
+    <td>Crear</td>
+    <td>INSERT</td>
+  </tr>
+  <tr>
+    <th>PUT</th>
+    <td>Actualizar datos del servidor</td>
+    <td>Update</td>
+    <td>UPDATE</td>
+  </tr>
+  <tr>
+    <th>DELETE</th>
+    <td>Eliminar datos del servidor</td>
+    <td>Delete</td>
+    <td>DELETE</td>
+  </tr>
+</table>
+
+### La Estructura de la URI
+
+REST no nos dice exactamente como deben ser las URI sino que nos dice las características que deben seguir dichas URI. 
+
+Entre las características que deben tener las URI tenemos las siguientes:
+* La URI no debe contener la acción, es decir no deberia haber verbos en la URI como borrar, copiar , imprimir, cerrar, etc. Estos ya son indicados como operaciones de HTTP.
+* La URI no debe contener el formato de los datos que solicitamos. Para indicar el tipo de formato que queremos que nos envie el servidor tendremos la cabecera Accept.
+* La propia URI hace referencia al recurso sin necesidad de parámetros. Por ejemplo si queremos el libro con idLibro=5, la URI no debe ser /api/libros?idLibro=5 sino que lo correcto es /api/libros/5.
+* Las URI pueden seguir una jerarquia, por ejemplo /api/libros/5/autor/2. Es decir queremos el autor con id=2 del libro número 5.
+* Para las búsquedas o filtrado si que se permiten los parámetros. 
+
+### Tratamiendo de errores
+
+La gestión de errores se realiza siguiendo los códigos de estado de HTTP. Estas frases están destinadas a dar una descripción intuitiva del estatus. 
+
+El primer dígito del código de respuesta especifica una de las cinco clases de respuesta. Como ejemplo tenemos los siguientes:
+
+* 1xx: Respuestas informativas
+2xx: Peticiones correctas
+200 OK
+201 Created
+204 No Content
+3xx: Redirecciones
+4xx: Errores del cliente
+400 Bad Request
+401 Unauthorized
+403 Forbidden
+404 Not Found
+418 I'm a teapot
+5xx: Errores de servidor
+500 Internal Server Error
+
+
+
+## HTTP
+
+REST,  es una arquitectura para aplicaciones en red similar a SOAP o XML-RPC pero se diferencia de ellos en su sencillez y que utiliza todas las características que puede de de HTTP en vez de reinventarse lo que ya tiene HTTP. Por ello es importante conocer los datos que enviamos y recibimos por HTTP.
+
+### Datos enviados:
+
+Los datos que se envían es una petición HTTP son:
+
+* La URI del recurso que se pide.
+* El método HTTP. ej. GET/POST/PUT/DELETE
+* Las cabeceras HTTP. Permiten al cliente y al servidor enviar información adicional junto a una petición o respuesta.
+* El cuerpo de la petición con los datos del usuario. Por ejemplo datos en formato JSON o datos en formato XML.
+
+### Datos recibidos:
+
+Los datos que se reciben en una petición HTTP son:
+
+* El código de estado
+* Las cabeceras HTTP de respuesta.
+* El cuerpo de la respuesta con los datos para el usuario. Por ejemplo la página HTML, datos en formato JSON o datos en formato XML.
+
+Ejemplo de una respuesta en formato .json:
 
 ```json
 {
