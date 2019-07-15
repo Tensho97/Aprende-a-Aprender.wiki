@@ -148,4 +148,4 @@ Ejemplo de una respuesta en formato .json:
 ***
 
 
-Autor : Julián
+Autor : Julián y Richard
