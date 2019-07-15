@@ -68,7 +68,7 @@ El primer dígito del código de respuesta especifica una de las cinco clases de
 
 * 1xx: Respuestas informativas
 * 2xx: Peticiones correctas
- * 200 OK
+ * * 200 OK
  * 201 Created
  * 204 No Content
 * 3xx: Redirecciones
