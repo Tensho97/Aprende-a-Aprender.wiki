@@ -8,7 +8,7 @@ En una aplicación RESTful la comunicación entre dispositivos se define en base
 * El formato de los datos
 * El estado de la aplicación
 * Cache
-* Etc.
+* Entre otros (paginación, etc).
 
 ![Rest](https://i.ytimg.com/vi/LooL6_chvN4/maxresdefault.jpg)
 
@@ -81,7 +81,27 @@ El primer dígito del código de respuesta especifica una de las cinco clases de
 * 5xx: Errores de servidor
   * 500 Internal Server Error
 
+REST no dice nada sobre que datos retornar cuando hay algún problema como es en el caso del 400 Bad Request y 500 Internal Server Error. Sin embargo, hay que tener cuidado con el contenido devuelto, dado que devolver un texto plano con la traza de una excepción podria ser un importante fallo de seguridad.
 
+### El formato de los datos
+
+Para indicar el formato en el que queremos que nos retornen los datos nos apoyamos en las cabeceras de la petición http. Ejemplo: Content-Type: application/json.
+
+* En la petición:
+   * Accept : Para indicar el formato de los datos que queremos que nos retorne el servidor
+   * ContentType : Para indicar el formato de los datos que le estamos enviando.
+* En la respuesta:
+   * ContentType : Para indicar el formato de los datos que se está devolviendo.
+
+
+
+### El estado de la aplicación
+
+Como caracteristica principal, en una aplicación RESTful nunca hay estado en el servidor para un cliente. Esto supone que cada petición debe ser independiente de las demas y nunca guardar nada en la sesión del servidor.
+
+### Cache
+
+Al ser una petición REST como cualquier otra petición a una página web deberíamos tener en cuenta que las peticiones se pueden cachear en el navegador o en cualquier otro punto de la red. Por ello en general es adecuado indicar desde el servidor si la respuesta puede ser o no cacheada.
 
 ## HTTP
 
