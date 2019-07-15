@@ -1,4 +1,4 @@
-Los servicios restful proporcionan una **interfaz para conectar varios sistemas basados en el protocolo HTTP** y nos sirve para **obtener y generar datos y operaciones**, devolviendo esos datos en formatos muy específicos, como XML Y JSON.
+Los servicios restful proporcionan una **interfaz para conectar varios sistemas basados en el protocolo HTTP** permitiendo **obtener y generar datos y operaciones**. Estos datos son devueltos en formatos muy específicos, como XML Y JSON.
 
 En una aplicación RESTful la comunicación entre dispositivos se define en base a los principios arquitectónicos que estable REST. Basicamente, REST nos indica como debe comunicarse una cliente con un servidor, especificando cosas como:
 
@@ -67,19 +67,19 @@ La gestión de errores se realiza siguiendo los códigos de estado de HTTP. Esta
 El primer dígito del código de respuesta especifica una de las cinco clases de respuesta. Como ejemplo tenemos los siguientes:
 
 * 1xx: Respuestas informativas
-2xx: Peticiones correctas
-200 OK
-201 Created
-204 No Content
-3xx: Redirecciones
-4xx: Errores del cliente
-400 Bad Request
-401 Unauthorized
-403 Forbidden
-404 Not Found
-418 I'm a teapot
-5xx: Errores de servidor
-500 Internal Server Error
+* 2xx: Peticiones correctas
+* * 200 OK
+* * 201 Created
+* * 204 No Content
+* 3xx: Redirecciones
+* 4xx: Errores del cliente
+* * 400 Bad Request
+* * 401 Unauthorized
+* * 403 Forbidden
+* * 404 Not Found
+* * 418 I'm a teapot
+* 5xx: Errores de servidor
+* * 500 Internal Server Error
 
 
 
