@@ -69,17 +69,17 @@ El primer dígito del código de respuesta especifica una de las cinco clases de
 * 1xx: Respuestas informativas
 * 2xx: Peticiones correctas
    * 200 OK
- * 201 Created
- * 204 No Content
+   * 201 Created
+   * 204 No Content
 * 3xx: Redirecciones
 * 4xx: Errores del cliente
- * 400 Bad Request
- * 401 Unauthorized
- * 403 Forbidden
- * 404 Not Found
- * 418 I'm a teapot
+  * 400 Bad Request
+  * 401 Unauthorized
+  * 403 Forbidden
+  * 404 Not Found
+  * 418 I'm a teapot
 * 5xx: Errores de servidor
- * 500 Internal Server Error
+  * 500 Internal Server Error
 
 
 
