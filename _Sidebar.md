@@ -24,8 +24,9 @@
   * [Scopes de variables](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Scopes-de-variables)
   * [Hoisting](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Hoisting)
   * [Arrow-functions](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Arrow-functions)
-  * [React](https://github.com/Tensho97/Aprende-a-Aprender/wiki/React)
   * [Tutorial](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Tutorial)
+
+* [React (JavaScript)] (https://github.com/Tensho97/Aprende-a-Aprender/wiki/React)
 
 ### :books: [Patrones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Patrones)
 
