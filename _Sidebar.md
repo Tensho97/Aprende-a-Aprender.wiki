@@ -21,6 +21,7 @@
   * [Interfaces Funcionales](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Interfaces-Funcionales)
 
 * [JavaScript](https://github.com/Tensho97/Aprende-a-Aprender/wiki/JavaScript)
+  * [Scopes de variables](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Variables,-scope-y-hosting)
   * [React](https://github.com/Tensho97/Aprende-a-Aprender/wiki/React)
   * [Tutorial](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Tutorial)
 
