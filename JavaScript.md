@@ -12,7 +12,7 @@ El 17 de Julio de 2015, ECMA International publicó la sexta versión de ECMAScr
 
 ## Documentacion oficial
 
-https://developer.mozilla.org/en-US/docs/Web/JavaScript
+https://reactjs.org/docs/getting-started.html
 
 ***
 ***
