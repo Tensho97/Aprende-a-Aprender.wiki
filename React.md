@@ -24,6 +24,10 @@ Al desarrollar una app en React Native, **el código que escribimos es el mismo 
 
 ![](https://raw.githubusercontent.com/monvillalon/react-page-layout/master/example.gif)
 
+## Documentacion oficial
+
+https://reactjs.org/docs/getting-started.html
+
 ![](https://cdn-media-1.freecodecamp.org/images/356UctzmEu8euFGJLpMVitFUDLy3LduQQTl4)
 
 ***
