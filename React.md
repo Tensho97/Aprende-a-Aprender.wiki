@@ -1,7 +1,7 @@
 # ¿Qué es?
 Es una **biblioteca Javascript de código abierto** desarrollada en Facebook para **facilitar** la **creación** de **componentes interactivos**, **re utilizables**, para interfaces de usuario. Uno de sus puntos más destacados, es que no sólo **se utiliza** en el **lado del cliente**, sino que también se puede representar en el **servidor**, y trabajar juntos.
 
-React **se utliza mayormente programando en TypeScript**, un lenguaje de código abierto desarrollado y mantenido por Microsoft. Es un superconjunto de JavaScript, que esencialmente añade tipado estático y objetos basados en clases.
+React **puede ser programado tanto JavaScript como en TypeScript**.Este ultimo es un lenguaje de código abierto desarrollado y mantenido por Microsoft. Es un superconjunto de JavaScript, que esencialmente añade tipado estático y objetos basados en clases.
 
 TypeScript extiende la sintaxis de JavaScript, por tanto cualquier código JavaScript existente debería funcionar sin problemas. Está pensado para grandes proyectos, los cuales a través de un compilador de TypeScript se traducen a código JavaScript original.
 
