@@ -26,7 +26,7 @@
   * [Arrow-functions](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Arrow-functions)
   * [Tutorial](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Tutorial)
 
-* [React, JavaScript] (https://github.com/Tensho97/Aprende-a-Aprender/wiki/React)
+* [React, JavaScript](https://github.com/Tensho97/Aprende-a-Aprender/wiki/React)
 
 ### :books: [Patrones](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Patrones)
 
