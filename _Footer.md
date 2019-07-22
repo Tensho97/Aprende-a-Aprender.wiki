@@ -10,4 +10,4 @@
 
 :dragon_face: [Miguelfs96](https://github.com/Miguelfs96)
 
-:dog: [KeQuiroga](https://github.com/keQuiroga)
+:dog: [kQuiroga](https://github.com/kQuiroga)
